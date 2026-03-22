@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mi primera página</title>
+</head>
+<body style="text-align:center; margin-top:100px;">
+
+  <h1>Mi botón chistoso 😂</h1>
+
+  <button onclick="sonido()">Pícale aquí</button>
+
+  <audio id="audio" src="cheems.mp3"></audio>
+
+  <script>
+    function sonido() {
+      document.getElementById("audio").play();
+    }
+  </script>
+
+</body>
+</html>
